@@ -1,0 +1,553 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\maham\\source\\Repos\\career\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AA17CCB1-B936-4AA3-8683-8133EE769464}|career\\career.csproj|c:\\users\\maham\\source\\repos\\career\\career\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA17CCB1-B936-4AA3-8683-8133EE769464}|career\\career.csproj|solutionrelative:career\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA17CCB1-B936-4AA3-8683-8133EE769464}|career\\career.csproj|c:\\users\\maham\\source\\repos\\career\\career\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA17CCB1-B936-4AA3-8683-8133EE769464}|career\\career.csproj|solutionrelative:career\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA17CCB1-B936-4AA3-8683-8133EE769464}|career\\career.csproj|c:\\users\\maham\\source\\repos\\career\\career\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA17CCB1-B936-4AA3-8683-8133EE769464}|career\\career.csproj|solutionrelative:career\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA17CCB1-B936-4AA3-8683-8133EE769464}|career\\career.csproj|c:\\users\\maham\\source\\repos\\career\\career\\dto\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA17CCB1-B936-4AA3-8683-8133EE769464}|career\\career.csproj|solutionrelative:career\\dto\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA17CCB1-B936-4AA3-8683-8133EE769464}|career\\career.csproj|c:\\users\\maham\\source\\repos\\career\\career\\dto\\updateavatardto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA17CCB1-B936-4AA3-8683-8133EE769464}|career\\career.csproj|solutionrelative:career\\dto\\updateavatardto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA17CCB1-B936-4AA3-8683-8133EE769464}|career\\career.csproj|c:\\users\\maham\\source\\repos\\career\\career\\career.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{AA17CCB1-B936-4AA3-8683-8133EE769464}|career\\career.csproj|solutionrelative:career\\career.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA17CCB1-B936-4AA3-8683-8133EE769464}|career\\career.csproj|c:\\users\\maham\\source\\repos\\career\\career\\dto\\updatenamedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA17CCB1-B936-4AA3-8683-8133EE769464}|career\\career.csproj|solutionrelative:career\\dto\\updatenamedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA17CCB1-B936-4AA3-8683-8133EE769464}|career\\career.csproj|c:\\users\\maham\\source\\repos\\career\\career\\data\\datacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA17CCB1-B936-4AA3-8683-8133EE769464}|career\\career.csproj|solutionrelative:career\\data\\datacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA17CCB1-B936-4AA3-8683-8133EE769464}|career\\career.csproj|c:\\users\\maham\\source\\repos\\career\\career\\dto\\changepassdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA17CCB1-B936-4AA3-8683-8133EE769464}|career\\career.csproj|solutionrelative:career\\dto\\changepassdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA17CCB1-B936-4AA3-8683-8133EE769464}|career\\career.csproj|c:\\users\\maham\\source\\repos\\career\\career\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA17CCB1-B936-4AA3-8683-8133EE769464}|career\\career.csproj|solutionrelative:career\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA17CCB1-B936-4AA3-8683-8133EE769464}|career\\career.csproj|c:\\users\\maham\\source\\repos\\career\\career\\helper\\passwordhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA17CCB1-B936-4AA3-8683-8133EE769464}|career\\career.csproj|solutionrelative:career\\helper\\passwordhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA17CCB1-B936-4AA3-8683-8133EE769464}|career\\career.csproj|c:\\users\\maham\\source\\repos\\career\\career\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA17CCB1-B936-4AA3-8683-8133EE769464}|career\\career.csproj|solutionrelative:career\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA17CCB1-B936-4AA3-8683-8133EE769464}|career\\career.csproj|c:\\users\\maham\\source\\repos\\career\\career\\dto\\refreshrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA17CCB1-B936-4AA3-8683-8133EE769464}|career\\career.csproj|solutionrelative:career\\dto\\refreshrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA17CCB1-B936-4AA3-8683-8133EE769464}|career\\career.csproj|c:\\users\\maham\\source\\repos\\career\\career\\dto\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA17CCB1-B936-4AA3-8683-8133EE769464}|career\\career.csproj|solutionrelative:career\\dto\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA17CCB1-B936-4AA3-8683-8133EE769464}|career\\career.csproj|c:\\users\\maham\\source\\repos\\career\\career\\dto\\tokenresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA17CCB1-B936-4AA3-8683-8133EE769464}|career\\career.csproj|solutionrelative:career\\dto\\tokenresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA17CCB1-B936-4AA3-8683-8133EE769464}|career\\career.csproj|c:\\users\\maham\\source\\repos\\career\\career\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{AA17CCB1-B936-4AA3-8683-8133EE769464}|career\\career.csproj|solutionrelative:career\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA17CCB1-B936-4AA3-8683-8133EE769464}|career\\career.csproj|c:\\users\\maham\\source\\repos\\career\\career\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{AA17CCB1-B936-4AA3-8683-8133EE769464}|career\\career.csproj|solutionrelative:career\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA17CCB1-B936-4AA3-8683-8133EE769464}|career\\career.csproj|c:\\users\\maham\\source\\repos\\career\\career\\models\\careergoal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA17CCB1-B936-4AA3-8683-8133EE769464}|career\\career.csproj|solutionrelative:career\\models\\careergoal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA17CCB1-B936-4AA3-8683-8133EE769464}|career\\career.csproj|c:\\users\\maham\\source\\repos\\career\\career\\models\\chat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA17CCB1-B936-4AA3-8683-8133EE769464}|career\\career.csproj|solutionrelative:career\\models\\chat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA17CCB1-B936-4AA3-8683-8133EE769464}|career\\career.csproj|c:\\users\\maham\\source\\repos\\career\\career\\models\\habit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA17CCB1-B936-4AA3-8683-8133EE769464}|career\\career.csproj|solutionrelative:career\\models\\habit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA17CCB1-B936-4AA3-8683-8133EE769464}|career\\career.csproj|c:\\users\\maham\\source\\repos\\career\\career\\models\\joborganizar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA17CCB1-B936-4AA3-8683-8133EE769464}|career\\career.csproj|solutionrelative:career\\models\\joborganizar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA17CCB1-B936-4AA3-8683-8133EE769464}|career\\career.csproj|c:\\users\\maham\\source\\repos\\career\\career\\models\\journalentry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA17CCB1-B936-4AA3-8683-8133EE769464}|career\\career.csproj|solutionrelative:career\\models\\journalentry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA17CCB1-B936-4AA3-8683-8133EE769464}|career\\career.csproj|c:\\users\\maham\\source\\repos\\career\\career\\models\\message.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA17CCB1-B936-4AA3-8683-8133EE769464}|career\\career.csproj|solutionrelative:career\\models\\message.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA17CCB1-B936-4AA3-8683-8133EE769464}|career\\career.csproj|c:\\users\\maham\\source\\repos\\career\\career\\models\\milestone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA17CCB1-B936-4AA3-8683-8133EE769464}|career\\career.csproj|solutionrelative:career\\models\\milestone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA17CCB1-B936-4AA3-8683-8133EE769464}|career\\career.csproj|c:\\users\\maham\\source\\repos\\career\\career\\models\\notification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA17CCB1-B936-4AA3-8683-8133EE769464}|career\\career.csproj|solutionrelative:career\\models\\notification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA17CCB1-B936-4AA3-8683-8133EE769464}|career\\career.csproj|c:\\users\\maham\\source\\repos\\career\\career\\models\\skills.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA17CCB1-B936-4AA3-8683-8133EE769464}|career\\career.csproj|solutionrelative:career\\models\\skills.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA17CCB1-B936-4AA3-8683-8133EE769464}|career\\career.csproj|c:\\users\\maham\\source\\repos\\career\\career\\migrations\\20250723211822_userr.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA17CCB1-B936-4AA3-8683-8133EE769464}|career\\career.csproj|solutionrelative:career\\migrations\\20250723211822_userr.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA17CCB1-B936-4AA3-8683-8133EE769464}|career\\career.csproj|c:\\users\\maham\\source\\repos\\career\\career\\migrations\\20250724145311_deletecas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA17CCB1-B936-4AA3-8683-8133EE769464}|career\\career.csproj|solutionrelative:career\\migrations\\20250724145311_deletecas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA17CCB1-B936-4AA3-8683-8133EE769464}|career\\career.csproj|c:\\users\\maham\\source\\repos\\career\\career\\migrations\\20250731170127_nn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA17CCB1-B936-4AA3-8683-8133EE769464}|career\\career.csproj|solutionrelative:career\\migrations\\20250731170127_nn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA17CCB1-B936-4AA3-8683-8133EE769464}|career\\career.csproj|c:\\users\\maham\\source\\repos\\career\\career\\migrations\\20250730205241_jwt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA17CCB1-B936-4AA3-8683-8133EE769464}|career\\career.csproj|solutionrelative:career\\migrations\\20250730205241_jwt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA17CCB1-B936-4AA3-8683-8133EE769464}|career\\career.csproj|c:\\users\\maham\\source\\repos\\career\\career\\migrations\\20250731154442_edit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA17CCB1-B936-4AA3-8683-8133EE769464}|career\\career.csproj|solutionrelative:career\\migrations\\20250731154442_edit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA17CCB1-B936-4AA3-8683-8133EE769464}|career\\career.csproj|c:\\users\\maham\\source\\repos\\career\\career\\migrations\\20250731154825_nulll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA17CCB1-B936-4AA3-8683-8133EE769464}|career\\career.csproj|solutionrelative:career\\migrations\\20250731154825_nulll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA17CCB1-B936-4AA3-8683-8133EE769464}|career\\career.csproj|c:\\users\\maham\\source\\repos\\career\\career\\migrations\\20250731154108_del.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA17CCB1-B936-4AA3-8683-8133EE769464}|career\\career.csproj|solutionrelative:career\\migrations\\20250731154108_del.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ChangepassDto.cs",
+              "DocumentMoniker": "C:\\Users\\maham\\source\\Repos\\career\\career\\DTO\\ChangepassDto.cs",
+              "RelativeDocumentMoniker": "career\\DTO\\ChangepassDto.cs",
+              "ToolTip": "C:\\Users\\maham\\source\\Repos\\career\\career\\DTO\\ChangepassDto.cs",
+              "RelativeToolTip": "career\\DTO\\ChangepassDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T17:25:12.763Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\maham\\source\\Repos\\career\\career\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "career\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\maham\\source\\Repos\\career\\career\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "career\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAHgAAAAAAAAAAAAAABMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-25T17:00:37.466Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\maham\\source\\Repos\\career\\career\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "career\\Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\maham\\source\\Repos\\career\\career\\Controllers\\UserController.cs",
+              "RelativeToolTip": "career\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-25T16:26:00.055Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "loginDto.cs",
+              "DocumentMoniker": "C:\\Users\\maham\\source\\Repos\\career\\career\\DTO\\loginDto.cs",
+              "RelativeDocumentMoniker": "career\\DTO\\loginDto.cs",
+              "ToolTip": "C:\\Users\\maham\\source\\Repos\\career\\career\\DTO\\loginDto.cs",
+              "RelativeToolTip": "career\\DTO\\loginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T18:03:24.945Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\maham\\source\\Repos\\career\\career\\Program.cs",
+              "RelativeDocumentMoniker": "career\\Program.cs",
+              "ToolTip": "C:\\Users\\maham\\source\\Repos\\career\\career\\Program.cs",
+              "RelativeToolTip": "career\\Program.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAAFMAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T20:13:02.756Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UpdateNameDto.cs",
+              "DocumentMoniker": "C:\\Users\\maham\\source\\Repos\\career\\career\\DTO\\UpdateNameDto.cs",
+              "RelativeDocumentMoniker": "career\\DTO\\UpdateNameDto.cs",
+              "ToolTip": "C:\\Users\\maham\\source\\Repos\\career\\career\\DTO\\UpdateNameDto.cs",
+              "RelativeToolTip": "career\\DTO\\UpdateNameDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T18:55:05.715Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UpdateAvatarDto.cs",
+              "DocumentMoniker": "C:\\Users\\maham\\source\\Repos\\career\\career\\DTO\\UpdateAvatarDto.cs",
+              "RelativeDocumentMoniker": "career\\DTO\\UpdateAvatarDto.cs",
+              "ToolTip": "C:\\Users\\maham\\source\\Repos\\career\\career\\DTO\\UpdateAvatarDto.cs",
+              "RelativeToolTip": "career\\DTO\\UpdateAvatarDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T19:22:00.368Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "career.csproj",
+              "DocumentMoniker": "C:\\Users\\maham\\source\\Repos\\career\\career\\career.csproj",
+              "RelativeDocumentMoniker": "career\\career.csproj",
+              "ToolTip": "C:\\Users\\maham\\source\\Repos\\career\\career\\career.csproj",
+              "RelativeToolTip": "career\\career.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-07-30T16:15:57.787Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\maham\\source\\Repos\\career\\career\\Models\\User.cs",
+              "RelativeDocumentMoniker": "career\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\maham\\source\\Repos\\career\\career\\Models\\User.cs",
+              "RelativeToolTip": "career\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T20:00:25.224Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DataContext.cs",
+              "DocumentMoniker": "C:\\Users\\maham\\source\\Repos\\career\\career\\Data\\DataContext.cs",
+              "RelativeDocumentMoniker": "career\\Data\\DataContext.cs",
+              "ToolTip": "C:\\Users\\maham\\source\\Repos\\career\\career\\Data\\DataContext.cs",
+              "RelativeToolTip": "career\\Data\\DataContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADkAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T20:08:41.204Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "TokenService.cs",
+              "DocumentMoniker": "C:\\Users\\maham\\source\\Repos\\career\\career\\services\\TokenService.cs",
+              "RelativeDocumentMoniker": "career\\services\\TokenService.cs",
+              "ToolTip": "C:\\Users\\maham\\source\\Repos\\career\\career\\services\\TokenService.cs",
+              "RelativeToolTip": "career\\services\\TokenService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABQAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T16:37:08.268Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "PasswordHelper.cs",
+              "DocumentMoniker": "C:\\Users\\maham\\source\\Repos\\career\\career\\Helper\\PasswordHelper.cs",
+              "RelativeDocumentMoniker": "career\\Helper\\PasswordHelper.cs",
+              "ToolTip": "C:\\Users\\maham\\source\\Repos\\career\\career\\Helper\\PasswordHelper.cs",
+              "RelativeToolTip": "career\\Helper\\PasswordHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T19:08:19.388Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "20250731170127_nn.cs",
+              "DocumentMoniker": "C:\\Users\\maham\\source\\Repos\\career\\career\\Migrations\\20250731170127_nn.cs",
+              "RelativeDocumentMoniker": "career\\Migrations\\20250731170127_nn.cs",
+              "ToolTip": "C:\\Users\\maham\\source\\Repos\\career\\career\\Migrations\\20250731170127_nn.cs",
+              "RelativeToolTip": "career\\Migrations\\20250731170127_nn.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T17:01:27.31Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "RefreshRequestDto.cs",
+              "DocumentMoniker": "C:\\Users\\maham\\source\\Repos\\career\\career\\DTO\\RefreshRequestDto.cs",
+              "RelativeDocumentMoniker": "career\\DTO\\RefreshRequestDto.cs",
+              "ToolTip": "C:\\Users\\maham\\source\\Repos\\career\\career\\DTO\\RefreshRequestDto.cs",
+              "RelativeToolTip": "career\\DTO\\RefreshRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T18:06:37.165Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "registerDto.cs",
+              "DocumentMoniker": "C:\\Users\\maham\\source\\Repos\\career\\career\\DTO\\registerDto.cs",
+              "RelativeDocumentMoniker": "career\\DTO\\registerDto.cs",
+              "ToolTip": "C:\\Users\\maham\\source\\Repos\\career\\career\\DTO\\registerDto.cs",
+              "RelativeToolTip": "career\\DTO\\registerDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T18:03:12.894Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "TokenResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\maham\\source\\Repos\\career\\career\\DTO\\TokenResponseDto.cs",
+              "RelativeDocumentMoniker": "career\\DTO\\TokenResponseDto.cs",
+              "ToolTip": "C:\\Users\\maham\\source\\Repos\\career\\career\\DTO\\TokenResponseDto.cs",
+              "RelativeToolTip": "career\\DTO\\TokenResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T18:05:11.58Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "20250730205241_jwt.cs",
+              "DocumentMoniker": "C:\\Users\\maham\\source\\Repos\\career\\career\\Migrations\\20250730205241_jwt.cs",
+              "RelativeDocumentMoniker": "career\\Migrations\\20250730205241_jwt.cs",
+              "ToolTip": "C:\\Users\\maham\\source\\Repos\\career\\career\\Migrations\\20250730205241_jwt.cs",
+              "RelativeToolTip": "career\\Migrations\\20250730205241_jwt.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T20:52:41.269Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "20250731154442_edit.cs",
+              "DocumentMoniker": "C:\\Users\\maham\\source\\Repos\\career\\career\\Migrations\\20250731154442_edit.cs",
+              "RelativeDocumentMoniker": "career\\Migrations\\20250731154442_edit.cs",
+              "ToolTip": "C:\\Users\\maham\\source\\Repos\\career\\career\\Migrations\\20250731154442_edit.cs",
+              "RelativeToolTip": "career\\Migrations\\20250731154442_edit.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T15:44:42.57Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "20250731154825_nulll.cs",
+              "DocumentMoniker": "C:\\Users\\maham\\source\\Repos\\career\\career\\Migrations\\20250731154825_nulll.cs",
+              "RelativeDocumentMoniker": "career\\Migrations\\20250731154825_nulll.cs",
+              "ToolTip": "C:\\Users\\maham\\source\\Repos\\career\\career\\Migrations\\20250731154825_nulll.cs",
+              "RelativeToolTip": "career\\Migrations\\20250731154825_nulll.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T15:48:25.166Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "20250731154108_del.cs",
+              "DocumentMoniker": "C:\\Users\\maham\\source\\Repos\\career\\career\\Migrations\\20250731154108_del.cs",
+              "RelativeDocumentMoniker": "career\\Migrations\\20250731154108_del.cs",
+              "ToolTip": "C:\\Users\\maham\\source\\Repos\\career\\career\\Migrations\\20250731154108_del.cs",
+              "RelativeToolTip": "career\\Migrations\\20250731154108_del.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T15:41:08.369Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\maham\\source\\Repos\\career\\career\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "career\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\maham\\source\\Repos\\career\\career\\appsettings.Development.json",
+              "RelativeToolTip": "career\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-23T20:05:53.027Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\maham\\source\\Repos\\career\\career\\appsettings.json",
+              "RelativeDocumentMoniker": "career\\appsettings.json",
+              "ToolTip": "C:\\Users\\maham\\source\\Repos\\career\\career\\appsettings.json",
+              "RelativeToolTip": "career\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-23T20:05:49.612Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "CareerGoal.cs",
+              "DocumentMoniker": "C:\\Users\\maham\\source\\Repos\\career\\career\\Models\\CareerGoal.cs",
+              "RelativeDocumentMoniker": "career\\Models\\CareerGoal.cs",
+              "ToolTip": "C:\\Users\\maham\\source\\Repos\\career\\career\\Models\\CareerGoal.cs",
+              "RelativeToolTip": "career\\Models\\CareerGoal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T20:00:15.322Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Chat.cs",
+              "DocumentMoniker": "C:\\Users\\maham\\source\\Repos\\career\\career\\Models\\Chat.cs",
+              "RelativeDocumentMoniker": "career\\Models\\Chat.cs",
+              "ToolTip": "C:\\Users\\maham\\source\\Repos\\career\\career\\Models\\Chat.cs",
+              "RelativeToolTip": "career\\Models\\Chat.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T20:00:45.01Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Habit.cs",
+              "DocumentMoniker": "C:\\Users\\maham\\source\\Repos\\career\\career\\Models\\Habit.cs",
+              "RelativeDocumentMoniker": "career\\Models\\Habit.cs",
+              "ToolTip": "C:\\Users\\maham\\source\\Repos\\career\\career\\Models\\Habit.cs",
+              "RelativeToolTip": "career\\Models\\Habit.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T20:00:13.547Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "JobOrganizar.cs",
+              "DocumentMoniker": "C:\\Users\\maham\\source\\Repos\\career\\career\\Models\\JobOrganizar.cs",
+              "RelativeDocumentMoniker": "career\\Models\\JobOrganizar.cs",
+              "ToolTip": "C:\\Users\\maham\\source\\Repos\\career\\career\\Models\\JobOrganizar.cs",
+              "RelativeToolTip": "career\\Models\\JobOrganizar.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T20:00:17.348Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "JournalEntry.cs",
+              "DocumentMoniker": "C:\\Users\\maham\\source\\Repos\\career\\career\\Models\\JournalEntry.cs",
+              "RelativeDocumentMoniker": "career\\Models\\JournalEntry.cs",
+              "ToolTip": "C:\\Users\\maham\\source\\Repos\\career\\career\\Models\\JournalEntry.cs",
+              "RelativeToolTip": "career\\Models\\JournalEntry.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T20:00:18.873Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Message.cs",
+              "DocumentMoniker": "C:\\Users\\maham\\source\\Repos\\career\\career\\Models\\Message.cs",
+              "RelativeDocumentMoniker": "career\\Models\\Message.cs",
+              "ToolTip": "C:\\Users\\maham\\source\\Repos\\career\\career\\Models\\Message.cs",
+              "RelativeToolTip": "career\\Models\\Message.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T20:00:57.753Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Milestone.cs",
+              "DocumentMoniker": "C:\\Users\\maham\\source\\Repos\\career\\career\\Models\\Milestone.cs",
+              "RelativeDocumentMoniker": "career\\Models\\Milestone.cs",
+              "ToolTip": "C:\\Users\\maham\\source\\Repos\\career\\career\\Models\\Milestone.cs",
+              "RelativeToolTip": "career\\Models\\Milestone.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T20:00:22.26Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Notification.cs",
+              "DocumentMoniker": "C:\\Users\\maham\\source\\Repos\\career\\career\\Models\\Notification.cs",
+              "RelativeDocumentMoniker": "career\\Models\\Notification.cs",
+              "ToolTip": "C:\\Users\\maham\\source\\Repos\\career\\career\\Models\\Notification.cs",
+              "RelativeToolTip": "career\\Models\\Notification.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T20:01:15.312Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Skills.cs",
+              "DocumentMoniker": "C:\\Users\\maham\\source\\Repos\\career\\career\\Models\\Skills.cs",
+              "RelativeDocumentMoniker": "career\\Models\\Skills.cs",
+              "ToolTip": "C:\\Users\\maham\\source\\Repos\\career\\career\\Models\\Skills.cs",
+              "RelativeToolTip": "career\\Models\\Skills.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T19:59:59.035Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "20250724145311_deletecas.cs",
+              "DocumentMoniker": "C:\\Users\\maham\\source\\Repos\\career\\career\\Migrations\\20250724145311_deletecas.cs",
+              "RelativeDocumentMoniker": "career\\Migrations\\20250724145311_deletecas.cs",
+              "ToolTip": "C:\\Users\\maham\\source\\Repos\\career\\career\\Migrations\\20250724145311_deletecas.cs",
+              "RelativeToolTip": "career\\Migrations\\20250724145311_deletecas.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-24T14:53:11.754Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "20250723211822_userr.cs",
+              "DocumentMoniker": "C:\\Users\\maham\\source\\Repos\\career\\career\\Migrations\\20250723211822_userr.cs",
+              "RelativeDocumentMoniker": "career\\Migrations\\20250723211822_userr.cs",
+              "ToolTip": "C:\\Users\\maham\\source\\Repos\\career\\career\\Migrations\\20250723211822_userr.cs",
+              "RelativeToolTip": "career\\Migrations\\20250723211822_userr.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T21:18:22.672Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
